@@ -5,6 +5,15 @@ import streamlit.components.v1 as components
 # --- KONFIGURACJA STRONY ---
 st.set_page_config(page_title="Mafia Manager", page_icon="🕵️‍♀️", layout="wide")
 
+# --- SIDEBAR (WSPARCIE) ---
+with st.sidebar:
+    st.title("☕ Wesprzyj Twórcę")
+    st.write("Podoba Ci się gra? Możesz postawić mi wirtualną kawę, żeby serwery działały szybciej! 😉")
+    # PONIŻEJ WKLEJ SWÓJ LINK Z BUYCOFFEE LUB BUYMEACOFFEE
+    st.link_button("🎁 Postaw mi kawę", "https://buycoffee.to/hambi")
+    st.divider()
+    st.info("MAFIA_IRL🕵️‍♀️")
+
 # --- EMOTKI ---
 ICONS = {
     'r_mafia': '🔪', 'r_doc': '🚑', 'r_sheriff': '🔫', 'r_cop': '👮‍♂️',
